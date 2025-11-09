@@ -1,0 +1,98 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    color: #444;
+    margin: 0;
+    padding: 0;
+}
+header {
+    text-align: center;
+    padding: 2em 1em;
+    background-color: #ffe6f2;
+}
+
+.foto-perfil img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #ffb6c1;
+    margin-bottom: 1em;
+}
+
+h1 {
+    color: #ff66b2;
+    font-size: 1.8em;
+    margin: 0.3em 0;
+}
+
+.frase {
+    font-style: italic;
+    color: #ff99c8;
+    font-size: 1.2em;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2em;
+    padding: 2em;
+}
+
+.gustos {
+    flex: 1;
+    min-width: 280px;
+    max-width: 400px;
+    background-color: #fff0f5;
+    border-radius: 15px;
+    padding: 1.5em;
+    box-shadow: 0 2px 8px rgba(255, 182, 193, 0.3);
+}
+
+.gusto {
+    text-align: center;
+    margin-bottom: 1.5em;
+}
+
+.gusto h3 {
+    color: #ff66b2;
+    font-size: 1.1em;
+    margin-bottom: 0.5em;
+}
+
+.gusto img {
+    width: 50%;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(255, 182, 193, 0.4);
+}
+
+.info {
+    flex: 1;
+    min-width: 280px;
+    max-width: 400px;
+    background-color: #fff0f5;
+    border-radius: 15px;
+    padding: 1.5em;
+    box-shadow: 0 2px 8px rgba(255, 182, 193, 0.3);
+}
+
+.info h2 {
+    text-align: center;
+    color: #ff66b2;
+}
+
+.info p {
+    line-height: 1.6;
+    margin: 0.5em 0;
+}
+
+
+footer {
+    text-align: center;
+    background-color: #ffb6c1;
+    color: white;
+    padding: 1em 0;
+    font-size: 0.9em;
+    margin-top: 2em;
+}
